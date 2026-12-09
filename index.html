@@ -11,13 +11,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Ephesis&display=swap">
   <link rel="stylesheet" href="style.css">
   <style>
-    /* Đóng khung & canh lề thẳng hàng tuyệt đối cho Lịch trình */
+    /* Đóng khung & canh lề thẳng hàng tuyệt đối cho Lịch trình (Tiếng Việt & Tiếng Đức ngang hàng) */
     .sched-box {
-      background: rgba(255, 255, 255, 0.92);
-      border: 1px solid #9fd3ec;
+      background: rgba(255, 253, 249, 0.92);
+      border: 1px solid rgba(197, 155, 95, 0.55);
       border-radius: 16px;
       padding: 6px 18px;
-      box-shadow: 0 6px 18px rgba(29, 67, 90, 0.06);
+      box-shadow: 0 6px 18px rgba(86, 61, 45, 0.06);
       text-align: left;
     }
     .sched-box .tl li {
@@ -26,13 +26,13 @@
       align-items: start;
       gap: 12px;
       padding: 14px 0;
-      border-bottom: 1px dashed rgba(43, 122, 158, 0.28);
+      border-bottom: 1px dashed rgba(197, 155, 95, 0.35);
     }
     .sched-box .tl li:last-child {
       border-bottom: none;
     }
     .sched-box .tl b {
-      color: var(--ocean-accent);
+      color: var(--gold);
       font-size: 14.5px;
       font-weight: 700;
       text-align: left;
@@ -41,16 +41,16 @@
     .sched-box .tl span {
       font-size: 14px;
       font-weight: 600;
-      color: var(--ocean-dark);
-      line-height: 1.45;
+      color: var(--brown);
+      line-height: 1.5;
     }
-    .sched-box .tl small {
+    .sched-box .tl .de-sub {
       display: block;
-      font-weight: 400;
-      font-style: italic;
-      font-size: 12.5px;
-      color: var(--ocean-soft);
-      margin-top: 2px;
+      font-weight: 600;
+      font-style: normal;
+      font-size: 14px;
+      color: var(--brown);
+      margin-top: 3px;
     }
     /* Ảnh minh họa Dresscode */
     .dresscode-img {
@@ -59,7 +59,7 @@
       object-fit: cover;
       border-radius: 12px;
       margin-top: 12px;
-      border: 1px solid #9fd3ec;
+      border: 1px solid rgba(197, 155, 95, 0.45);
       display: block;
       cursor: pointer;
     }
@@ -75,12 +75,12 @@
       <!-- Hiệu ứng quả địa cầu & đường bay SVG động -->
       <div class="globe-box">
         <svg viewBox="0 0 200 200" class="globe-svg">
-          <circle cx="100" cy="100" r="78" fill="none" stroke="rgba(43,122,158,0.35)" stroke-width="1"/>
-          <ellipse cx="100" cy="100" rx="38" ry="78" fill="none" stroke="rgba(43,122,158,0.35)" stroke-width="1"/>
-          <ellipse cx="100" cy="100" rx="78" ry="32" fill="none" stroke="rgba(43,122,158,0.35)" stroke-width="1"/>
-          <path id="flight-arc" d="M 32 145 Q 100 35 168 65" fill="none" stroke="#2b7a9e" stroke-width="2" stroke-dasharray="5 5" class="dash-anim"/>
+          <circle cx="100" cy="100" r="78" fill="none" stroke="rgba(197,155,95,0.45)" stroke-width="1"/>
+          <ellipse cx="100" cy="100" rx="38" ry="78" fill="none" stroke="rgba(197,155,95,0.45)" stroke-width="1"/>
+          <ellipse cx="100" cy="100" rx="78" ry="32" fill="none" stroke="rgba(197,155,95,0.45)" stroke-width="1"/>
+          <path id="flight-arc" d="M 32 145 Q 100 35 168 65" fill="none" stroke="#c59b5f" stroke-width="2" stroke-dasharray="5 5" class="dash-anim"/>
           <g class="plane-mover">
-            <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#1d435a" transform="translate(-12, -12) rotate(55 12 12)"/>
+            <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" fill="#563d2d" transform="translate(-12, -12) rotate(55 12 12)"/>
           </g>
         </svg>
       </div>
@@ -123,18 +123,20 @@
       <figure class="frame-photo"><img src="assets/img/og.jpg" alt="Kate &amp; Arni"></figure>
       
       <div class="guest-box">
-        <p style="font-size: 13px;">Kính mời / Einladung für</p>
+        <p style="font-size: 13.5px; font-weight: 600; color: var(--brown);">Kính mời / Einladung für</p>
         <strong id="guest-name">Quý vị / Liebe Gäste</strong>
       </div>
 
       <div class="letter">
-        <p style="font-weight: 600;">
-          Hai nền văn hóa – Một hành trình yêu thương<br>
-          <i style="font-weight: 400; font-size: 13.5px;">Zwei Kulturen – Eine gemeinsame Zukunft</i>
+        <p style="font-weight: 700;">
+          Hai nền văn hóa – Một hành trình yêu thương
+          <span class="de-line">Zwei Kulturen – Eine gemeinsame Zukunft</span>
         </p>
-        <p>Chúng tôi rất hân hạnh được đón tiếp Quý vị tại tiệc cưới của chúng tôi.<br>
-        <i style="font-size: 13.5px;">Wir freuen uns sehr, Sie zu unserer Hochzeit einzuladen.</i></p>
-        <p style="font-size: 17px; font-weight: 600; margin-top: 16px;">
+        <p>
+          Chúng tôi rất hân hạnh được đón tiếp Quý vị tại tiệc cưới của chúng tôi.
+          <span class="de-line">Wir freuen uns sehr, Sie zu unserer Hochzeit einzuladen.</span>
+        </p>
+        <p style="font-size: 17px; font-weight: 700; margin-top: 16px;">
           LÊ THỊ NGỌC HOA (KATE)<br>♥<br>ARNOLD JURI (ARNI)
         </p>
       </div>
@@ -224,38 +226,38 @@
         <ul class="tl">
           <li>
             <b>16:30</b>
-            <span>Đón khách &amp; uống cocktail<small>Empfang der Gäste &amp; Cocktail</small></span>
+            <span>Đón khách &amp; uống cocktail<span class="de-sub">Empfang der Gäste &amp; Cocktail</span></span>
           </li>
           <li>
             <b>17:00 – 17:30</b>
-            <span>Bắt đầu nghi lễ chính của tiệc cưới<small>Beginn der Hochzeitszeremonie</small></span>
+            <span>Bắt đầu nghi lễ chính của tiệc cưới<span class="de-sub">Beginn der Hochzeitszeremonie</span></span>
           </li>
           <li>
             <b>17:30 – 18:00</b>
-            <span>Chụp ảnh &amp; ghi lại khoảnh khắc lãng mạn<small>Fotos &amp; unvergessliche Momente</small></span>
+            <span>Chụp ảnh &amp; ghi lại khoảnh khắc lãng mạn<span class="de-sub">Fotos &amp; unvergessliche Momente</span></span>
           </li>
           <li>
             <b>18:30</b>
-            <span>Bắt đầu tiệc chiêu đãi<small>Beginn des Hochzeitsdinners</small></span>
+            <span>Bắt đầu tiệc chiêu đãi<span class="de-sub">Beginn des Hochzeitsdinners</span></span>
           </li>
         </ul>
       </div>
 
       <!-- Mục Dresscode kèm ảnh minh họa -->
-      <div class="guest-box" style="margin-top: 16px; text-align: left; padding: 16px 18px; border-radius: 16px; box-shadow: 0 6px 18px rgba(29, 67, 90, 0.06);">
-        <p style="font-weight: 700; font-size: 13px; letter-spacing: 1px; color: var(--ocean-accent);">TRANG PHỤC / DRESSCODE</p>
-        <p style="font-size: 14px; font-weight: 600; color: var(--ocean-dark); margin-top: 6px;">Trang phục thoải mái, phù hợp tiệc trên biển</p>
-        <p style="font-size: 12.5px; font-style: italic; color: var(--ocean-soft); margin-top: 2px;">Bequeme, sommerliche Kleidung – passend zur Strandhochzeit</p>
+      <div class="guest-box" style="margin-top: 16px; text-align: left; padding: 16px 18px; border-radius: 16px; box-shadow: 0 6px 18px rgba(86, 61, 45, 0.06);">
+        <p style="font-weight: 700; font-size: 13px; letter-spacing: 1px; color: var(--gold);">TRANG PHỤC / DRESSCODE</p>
+        <p style="font-size: 14px; font-weight: 600; color: var(--brown); margin-top: 6px; line-height: 1.55;">Trang phục thoải mái, phù hợp tiệc trên biển</p>
+        <p style="font-size: 14px; font-weight: 600; color: var(--brown); margin-top: 4px; line-height: 1.55;">Bequeme, sommerliche Kleidung – passend zur Strandhochzeit</p>
         <img src="assets/img/dresscode.jpg" alt="Gợi ý trang phục tiệc cưới bãi biển" class="dresscode-img">
       </div>
 
       <!-- Mục Lưu ý tiệc dành riêng cho người lớn (Adults-Only) -->
-      <div class="guest-box" style="margin-top: 16px; text-align: left; padding: 16px 18px; border-radius: 16px; box-shadow: 0 6px 18px rgba(29, 67, 90, 0.06);">
-        <p style="font-weight: 700; font-size: 13px; letter-spacing: 1px; color: var(--ocean-accent);">LƯU Ý NHỎ / KLEINER HINWEIS</p>
-        <p style="font-size: 14px; font-weight: 500; color: var(--ocean-dark); margin-top: 6px; line-height: 1.55;">
+      <div class="guest-box" style="margin-top: 16px; text-align: left; padding: 16px 18px; border-radius: 16px; box-shadow: 0 6px 18px rgba(86, 61, 45, 0.06);">
+        <p style="font-weight: 700; font-size: 13px; letter-spacing: 1px; color: var(--gold);">LƯU Ý NHỎ / KLEINER HINWEIS</p>
+        <p style="font-size: 14px; font-weight: 500; color: var(--brown); margin-top: 6px; line-height: 1.6;">
           Để Quý vị có thể thư giãn và tận hưởng trọn vẹn buổi tiệc bên bờ biển, chúng mình xin phép tổ chức một buổi tiệc thân mật dành riêng cho người lớn. Rất mong nhận được sự thấu hiểu và yêu thương từ Quý vị! ♥
         </p>
-        <p style="font-size: 12.5px; font-style: italic; color: var(--ocean-soft); margin-top: 6px; line-height: 1.5;">
+        <p style="font-size: 14px; font-weight: 500; color: var(--brown); margin-top: 8px; padding-top: 8px; border-top: 1px dashed rgba(197, 155, 95, 0.35); line-height: 1.6;">
           Damit Sie diesen besonderen Abend am Strand entspannt und in vollen Zügen genießen können, feiern wir unsere Hochzeit im Kreis der Erwachsenen. Wir danken Ihnen herzlich für Ihr Verständnis!
         </p>
       </div>
@@ -266,7 +268,7 @@
       <p class="label">LOCATION</p>
       <h2>Địa điểm tổ chức</h2>
       <h4>NHÀ HÀNG BỐN MÙA (BON MUA PARK)</h4>
-      <p class="addr">38 Trần Phú, Nha Trang, Khánh Hòa<br><small>Bon Mua Park · Strand von Nha Trang, Vietnam</small></p>
+      <p class="addr">38 Trần Phú, Nha Trang, Khánh Hòa<br>Bon Mua Park · Strand von Nha Trang, Vietnam</p>
       <div class="mapbox">
         <iframe title="Bản đồ Nhà Hàng Bốn Mùa - 38 Trần Phú, Nha Trang" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Nh%C3%A0%20H%C3%A0ng%20B%E1%BB%91n%20M%C3%B9a%2038%20Tr%E1%BA%A7n%20Ph%C3%BA%20Nha%20Trang&t=&z=16&ie=UTF8&iwloc=&output=embed"></iframe>
       </div>
@@ -276,8 +278,8 @@
     <!-- Album ảnh cưới -->
     <section class="sec rv">
       <p class="label">GALLERY</p>
-      <h2 style="font-size: 26px; line-height: 1.35; margin-bottom: 6px;">Tình yêu của chúng mình được gói gọn ở đây</h2>
-      <p style="font-size: 13.5px; font-style: italic; color: var(--ocean-soft); margin-bottom: 20px;">Unsere Liebe, festgehalten in diesen Momenten</p>
+      <h2 style="font-size: 25px; line-height: 1.35; margin-bottom: 6px;">Tình yêu của chúng mình được gói gọn ở đây</h2>
+      <h2 style="font-size: 23px; line-height: 1.35; margin-bottom: 20px;">Unsere Liebe, festgehalten in diesen Momenten</h2>
       <div class="photos" id="gallery">
         <button type="button" class="big"><img src="assets/img/g1.jpg" alt=""></button>
         <button type="button"><img src="assets/img/g2.jpg" alt=""></button>
@@ -306,7 +308,7 @@
 
     <footer class="ending">
       <p class="script">Save the Date · 17.07.2027</p>
-      <p>Hẹn gặp Quý vị tại Nhà Hàng Bốn Mùa, Nha Trang! ♡<br><small>Wir freuen uns auf Sie!</small></p>
+      <p>Hẹn gặp Quý vị tại Nhà Hàng Bốn Mùa, Nha Trang! ♡<br>Wir freuen uns auf Sie!</p>
     </footer>
   </main>
 
