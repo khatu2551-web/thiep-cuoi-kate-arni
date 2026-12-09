@@ -62,7 +62,7 @@ body.locked {
 .ticket {
   width: 100%;
   max-width: 390px;
-  background: rgba(255, 253, 249, 0.91);
+  background: rgba(255, 253, 249, 0.92);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border: 1.5px solid var(--gold);
@@ -133,7 +133,8 @@ body.locked {
 }
 
 .cell .k {
-  font-size: 11px;
+  font-size: 11.5px;
+  font-weight: 600;
   color: var(--brown-soft);
 }
 
@@ -202,7 +203,8 @@ body.locked {
 }
 
 .tk-hint {
-  font-size: 11px;
+  font-size: 11.5px;
+  font-weight: 600;
   color: var(--brown-soft);
   margin-top: 10px;
 }
@@ -263,7 +265,7 @@ h2 {
   transform: translateY(0);
 }
 
-/* Lời mời & Khung khách */
+/* Lời mời & Khung khách (Tiếng Việt & Tiếng Đức ngang hàng) */
 .frame-photo img {
   width: 100%;
   border-radius: 16px;
@@ -293,13 +295,19 @@ h2 {
 
 .letter p {
   font-size: 14.5px;
+  font-weight: 500;
   line-height: 1.75;
   margin-bottom: 14px;
   color: var(--brown);
 }
 
-.letter i {
-  color: var(--brown-soft);
+.letter .de-line {
+  display: block;
+  margin-top: 4px;
+  font-size: 14.5px;
+  font-weight: inherit;
+  font-style: normal;
+  color: var(--brown);
 }
 
 /* 3. LỊCH & ĐẾM NGƯỢC */
@@ -374,7 +382,8 @@ h2 {
 }
 
 .fam p {
-  font-size: 13.5px;
+  font-size: 14px;
+  font-weight: 500;
   line-height: 1.6;
   color: var(--brown);
 }
@@ -383,7 +392,7 @@ h2 {
   margin-top: 10px;
 }
 
-/* 5. CÂU CHUYỆN TÌNH YÊU (OUR LOVE STORY) */
+/* 5. CÂU CHUYỆN TÌNH YÊU (TIẾNG VIỆT & TIẾNG ĐỨC NGANG HÀNG) */
 .story-list {
   position: relative;
   text-align: left;
@@ -441,20 +450,24 @@ h2 {
   font-family: 'Cormorant Garamond', serif;
   font-size: 20px;
   color: var(--brown);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .story-item p {
-  font-size: 13.5px;
+  font-size: 14px;
+  font-weight: 500;
   line-height: 1.65;
   color: var(--brown);
 }
 
 .story-item p.de {
-  font-style: italic;
-  color: var(--brown-soft);
-  margin-top: 4px;
-  font-size: 13px;
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--brown);
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(197, 155, 95, 0.35);
 }
 
 .story-photos {
@@ -500,7 +513,9 @@ h4 {
 
 .addr {
   font-size: 14px;
-  color: var(--brown-soft);
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--brown);
 }
 
 .mapbox iframe {
@@ -570,12 +585,14 @@ h4 {
   background: rgba(255, 253, 249, 0.95);
   color: var(--brown);
   font-family: inherit;
+  font-size: 14px;
 }
 
 .radio-group {
   display: flex;
   gap: 14px;
   font-size: 14px;
+  font-weight: 600;
   color: var(--brown);
 }
 
@@ -586,11 +603,13 @@ h4 {
   padding: 13px;
   border-radius: 10px;
   font-weight: 700;
+  font-size: 14.5px;
   cursor: pointer;
 }
 
 .msg {
-  font-size: 13px;
+  font-size: 13.5px;
+  font-weight: 600;
   color: var(--brown);
   text-align: center;
 }
@@ -598,13 +617,11 @@ h4 {
 .ending {
   padding: 40px 20px;
   text-align: center;
-  font-size: 14px;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.7;
   color: var(--brown);
   background: rgba(251, 246, 238, 0.65);
-}
-
-.ending small {
-  color: var(--brown-soft);
 }
 
 /* 9. LIGHTBOX & NÚT NHẠC XOAY */
